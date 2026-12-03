@@ -3,7 +3,7 @@
 #include <stdio.h>
 void main()
 {
-    int n, i = 2, fact, count = 0;
+    int n, i = 2,  count = 0;
     printf("Enter Number : ");
     scanf("%d", &n);
 
